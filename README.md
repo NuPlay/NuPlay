@@ -1,4 +1,4 @@
-![GithubBanner](https://github.com/NuPlay/NuPlay/assets/73557895/9738b3c4-9ee8-477b-bb19-7efe0cb90451)
+![GithubBanner](assets/banner.webp)
 
 <div align="center">
 
@@ -38,11 +38,25 @@
 <table align="center">
   <tr>
     <td align="center" width="140">
+      <a href="https://apps.apple.com/kr/app/kelm/id6821562940?mt=12">
+        <img src="assets/app-icons/kelm.png" width="72" alt="Kelm icon"/><br/>
+        Kelm
+      </a>
+    </td>
+    <td align="center" width="140">
+      <a href="https://apps.apple.com/kr/app/dayline-%ED%95%98%EB%A3%A8-%ED%94%8C%EB%9E%98%EB%84%88/id6806781779">
+        <img src="assets/app-icons/dayline.png" width="72" alt="Dayline icon"/><br/>
+        Dayline
+      </a>
+    </td>
+    <td align="center" width="140">
       <a href="https://apps.apple.com/kr/app/pixi-layout/id6752223048">
         <img src="assets/app-icons/pixi.png" width="72" alt="Pixi icon"/><br/>
         Pixi
       </a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="140">
       <a href="https://apps.apple.com/kr/app/dropui/id6450929988">
         <img src="assets/app-icons/dropui.png" width="72" alt="DropUI icon"/><br/>
